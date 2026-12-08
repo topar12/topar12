@@ -2,4 +2,4 @@
 
 I plan and build AI services.
 
-[Portfolio](https://juho.halia.kr/) · [LinkedIn](https://www.linkedin.com/in/juholee94/)
+[Portfolio](https://juho.info/) · [LinkedIn](https://www.linkedin.com/in/juholee94/)
